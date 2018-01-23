@@ -39,14 +39,28 @@ Collection "POI_Photos" :
 
 Liste des types
 ===============
-string: 
-int: 
-float: 
-money: 
-date: 
-datetime: 
-time: 
-bool: 
-latlng: 
-subdocument: 
-subdocuments: 
+* string: 
+* html: 
+* email: 
+* int: 
+* float: 
+* money: 
+* date: 
+* datetime: 
+* time: 
+* bool: 
+* latlng: 
+* image
+* file
+* subdocument: 
+* subdocuments: 
+
+Configuration des types
+=======================
+Chaque type pourra avoir, à configurer : 
+* Une valeur par défaut
+* Une liste de choix possibles
+* Un intervalle de choix possibles 
+* Une taille pour redimensionner les images
+* Un dossier différent pour l'upload de fichiers
+* Une source de données pour les sous-documents
