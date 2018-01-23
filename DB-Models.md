@@ -23,10 +23,10 @@ sunday: subdocument:POI_Day
 Collection "POI_Day" : 
 ---------------------------
 opened: bool,
-from: hour,
-to: hour,
-from2: hour,
-to2: hour
+from: time,
+to: time,
+from2: time,
+to2: time
 
 Collection "POI_Photos" : 
 ---------------------------
@@ -35,3 +35,18 @@ path: string,
 added: datetime, default at now,
 by: string,
 enabled: bool
+
+
+Liste des types
+===============
+string: 
+int: 
+float: 
+money: 
+date: 
+datetime: 
+time: 
+bool: 
+latlng: 
+subdocument: 
+subdocuments: 
