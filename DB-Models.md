@@ -64,3 +64,4 @@ Chaque type pourra avoir, à configurer :
 * Une taille pour redimensionner les images
 * Un dossier différent pour l'upload de fichiers
 * Une source de données pour les sous-documents
+* Pour les sous-documents, si c'est une relation lien simple (pas de cascade, lien vers le document), une relation parent-enfant (cascade à la suppression / MàJ), etc
