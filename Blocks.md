@@ -58,6 +58,20 @@ Types de configurations:
 | background | Configuration d'un fond : couleur, image, répétition, position, etc |
 | font       | Configuration d'une police : police, taille, graisse, etc           |
 | color      | Configuration d'une couleur simple                                  |
+| bool       | Simple checkbox                                                     |
+| select     | Liste déroulante                                                    |
+| list       | Liste déroulante à choix multiple                                   |
+| latlng     | Configuration d'une position gps                                    |
+| date       | Configuration d'une date                                            |
+| datetime   | Configuration d'une date avec heure                                 |
+| time       | Configuration d'une heure                                           |
+| money      | Configuration d'un montant                                          |
+| int        | Configuration d'un nombre                                           |
+| float      | Configuration d'un nombre à virgule flottante                       |
+| collection | Configuration d'une collection à utiliser comme source de données   |
+| field      | Configuration d'un champ à utiliser (possible de lier à la configuration de la collection) |
+| email      | Configuration d'une adresse email (avec validation)                 |
+| url        | Configuration d'une adresse web (avec validation)                   |
 
 Structure de données de chaque bloc instancié
 =============================================
