@@ -50,8 +50,9 @@ Liste des types
 * time: 
 * bool: 
 * latlng: 
-* image
-* file
+* image:
+* file:
+* list:
 * subdocument: 
 * subdocuments: 
 
