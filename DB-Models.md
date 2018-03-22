@@ -41,6 +41,7 @@ Liste des types
 ===============
 * string: 
 * html: 
+* password:
 * email: 
 * int: 
 * float: 
